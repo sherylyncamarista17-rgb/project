@@ -1,0 +1,146 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #2c0be8;
+  line-height: 1.6;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  background-color: black;
+  
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+  padding: 10px 30px;
+}
+
+.logo-img {
+  width: 100px;
+  height: 100px;
+}
+
+.company-title {
+  font-size: 22px;
+  margin-left: 15px;
+  color:lightblue;
+}
+
+.nav {
+  display: flex;
+  justify-content: center;
+  background-color: burlywood;
+  padding: 10px 0;
+  gap: 30px;
+}
+
+.nav a {
+  text-decoration: none;
+  font-size: 18px;
+  color: #0f0707ea;
+  transition: color 0.3s, font-size 0.3s;
+}
+
+.nav a:hover {
+  color: #1e88e5;
+  font-size: 19px;
+}
+
+
+.main-content {
+  min-height: 700px;
+  background-image: url("../opp.jpeg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.footer {
+  background-color: #2c2828;
+  text-align: center;
+  padding: 15px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #a99c9c;
+  border-top: 1px solid #ddd;
+}
+
+.content-section {
+  max-width: 800px;
+  margin: 0px auto;
+  background-color: hsla(196, 85%, 31%, 0);
+  padding: 50px;
+  color: hwb(240 5% 61% / 0.801);
+  border-radius: 50px;
+  box-shadow: 0 0 10px rgb(215, 229, 137);
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.login-form label {
+  font-weight: bold;
+}
+
+.login-form input {
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.login-form button {
+  padding: 10px;
+  background-color: #1e88e5;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.login-form button:hover {
+  background-color: #1565c0;
+}
+
+.nav a.active {
+  color: #1e88e5;
+  font-weight: bold;
+  border-bottom: 2px solid #1e88e5;
+}
+.abouttk{
+  text-align: center;
+}
+.picture{
+  width: 450px;
+  border-radius: 40%;
+  margin-left: 10px;
+  margin-top: 10px;
+}
+.picture2{
+  width: 450px;
+  border-radius: 40%;
+  margin-left: 10px;
+  margin-top: 10px;
+}
+.picture3{
+  width: 450px;
+  border-radius: 40%;
+  margin-left: 10px;
+  margin-top: 10px;
+}
